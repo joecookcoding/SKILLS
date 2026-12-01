@@ -1,6 +1,6 @@
 ---
 name: codebase-exploration
-description: "Investigate-before-mutate discipline, so new code never duplicates an existing helper. Use whenever the user asks to fix a bug, add a feature, refactor code, extend a system, implement something new, or change how an existing piece of code behaves — including \"fix this bug\", \"add support for X\", \"refactor Y\", \"where should I put this\", \"extend the auth flow\", \"implement Z\", \"wire up the new endpoint\", \"modify how the worker handles N\", \"the API is returning the wrong thing, fix it\", or any task that involves writing or changing more than a one-line edit. Also trigger on questions like \"where does X get called\", \"what existing function does this\", \"is there already a helper for Y\", \"how does this dispatch work\" — the moments when investigation saves the most rework. Skip only for: trivial one-line edits, typos, removing a print, or tasks where the user has already named the exact file + symbol + change."
+description: "Investigate before changing code, so new code reuses existing helpers instead of duplicating them. Use before fixing a bug, adding a feature, refactoring, or any change beyond a one-line edit, and for \"where does X get called\", \"is there already a helper for Y\", \"how does this dispatch work\". Skip for typos and edits where the exact file and symbol are already named."
 metadata:
   version: "1.0.0"
   tags: [code, investigation, bug-fix, refactor, multi-step]

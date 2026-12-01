@@ -1,6 +1,6 @@
 ---
 name: profile-hero-redesign
-description: A 5-step workflow for turning a clean-but-generic profile, personal-brand, coach, speaker, author, creator, consultant, counselor, newsletter, or service-provider hero section into a focused, modern, premium, trust-building, conversion-driven layout. Use whenever the user wants to "redesign / audit / fix / improve / rework my hero", says their hero "feels generic / flat / forgettable / template-y", complains the headline is weak, the CTA is invisible, the portrait looks pasted in, the page lacks focal point or depth, the mobile version collapses into a generic stack, the opt-in form doesn't convert, or shares a screenshot of an above-the-fold section asking what's wrong. Also triggers on "newsletter landing page hero", "subscribe form design", "book-a-call hero", "personal brand homepage redesign", "make my hero more premium / editorial / elevated". Always invoke this BEFORE jumping to layout or visual fixes when a hero is on the table — diagnosis comes first.
+description: "5-step workflow to diagnose and redesign a generic personal-brand, coach, creator, counselor, newsletter or service-provider hero section into a focused, premium, converting layout. Use for \"redesign/fix my hero\", \"hero feels generic\", weak headline, invisible CTA, opt-in form not converting, or an above-the-fold screenshot asking what's wrong. Diagnose before any visual fix."
 ---
 
 # Profile Hero Redesign

@@ -1,6 +1,6 @@
 ---
 name: skill-optimizer
-description: Audit and upgrade existing Claude Code skills against Anthropic's skill-authoring guidance. Use for "optimize my skills", "enhance this skill", "audit my skills", "skill health check", "improve this skill", "why didn't skill X trigger", "skill descriptions are cut short", "trim skill descriptions", "review my SKILL.md", or right after authoring a new skill. Not for creating skills (skill-creator) or repo AGENTS.md memory (optimize-claude-memory).
+description: "Audit and upgrade existing Claude Code skills against Anthropic's skill-authoring guidance. Use for \"optimize/audit my skills\", \"improve this skill\", \"why didn't skill X trigger\", \"trim skill descriptions\", \"review my SKILL.md\", or right after authoring a skill. Not for creating skills (skill-creator) or AGENTS.md memory (optimize-claude-memory)."
 ---
 
 # Skill Optimizer

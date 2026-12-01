@@ -1,6 +1,6 @@
 ---
 name: test-strategy
-description: "Decide which tests a change needs, which to skip, and which existing tests to delete, so an agent proves its work with evidence instead of a green count. Use for \"what tests should I write\", \"add tests for this\", \"write a test plan\", \"how do I verify this change\", \"tests pass but it's broken\", \"is this test worth keeping\", \"review our test suite\", \"too many tests\", \"tests break every refactor\", \"should I mock this\", \"snapshot tests\", \"flaky test\", \"add a retry to this test\", \"E2E vs unit\", \"property-based tests\", \"fast-check\", \"Hypothesis\", \"differential test for a migration\", \"set up a verify skill\", \"commit gate\", \"reliability checklist\". Not for test-framework syntax alone, or for reviewing a diff for bugs (code-review)."
+description: "Decide which tests a change needs, which to skip and which to delete, so work is proven by evidence rather than a green count. Use for \"what tests should I write\", \"how do I verify this\", \"tests pass but it's broken\", \"tests break every refactor\", \"should I mock this\", flaky or snapshot tests, E2E vs unit, property-based or differential tests. Not for framework syntax or diff bug review."
 ---
 
 # Test Strategy

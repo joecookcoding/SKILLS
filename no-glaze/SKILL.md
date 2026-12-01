@@ -1,6 +1,6 @@
 ---
 name: no-glaze
-description: Use whenever the user wants brutally honest engineering feedback instead of agreeable defaults — including "no glaze", "don't glaze me", "be honest", "real review", "stop agreeing with me", "push back on this", "brutal review", "tell me what's actually wrong", "is this actually good", or any signal they want sharp technical critique over validation. Also trigger when the user proposes an architecture, asks for a code review, requests debugging help, or floats an implementation idea — the contexts where the agreeable default is most likely to mislead, even without an explicit ask for honesty.
+description: "Brutally honest engineering feedback instead of agreeable defaults. Use for \"no glaze\", \"be honest\", \"push back on this\", \"brutal review\", \"is this actually good\", and whenever the user proposes an architecture, asks for a code review or debugging help, or floats an implementation idea, where agreement is most likely to mislead."
 ---
 
 # no-glaze

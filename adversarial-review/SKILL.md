@@ -1,6 +1,6 @@
 ---
 name: adversarial-review
-description: "Multi-role adversarial review (Investigator, Devil's Advocate, Impact Tracer and more) that catches what a single pass would miss. Use for \"thorough review\", \"adversarial review\", \"second opinion\", \"red team\", \"devil's advocate\", \"steelman / strongest case against\", \"pre-merge review\", \"ship/no-ship call\", \"production-readiness review\", \"is this safe to ship\", \"what am I missing\", \"talk me out of this\", \"poke holes in\", \"challenge my plan\", \"stress test this decision\", \"find what I'm not seeing\" — or validating any high-stakes engineering or business decision before commitment: PRs, architecture, database migrations, auth/permissions changes, refactor plans, AI agent designs, vendor selection, hiring, roadmap calls. Skip for: simple one-shot answers, throwaway scripts, light cleanup reviews, or when the user already knows the answer and just wants execution."
+description: "Multi-role adversarial review (investigator, devil's advocate, impact tracer, fix planner) for high-stakes or hard-to-reverse calls: PRs, architecture, migrations, auth changes, agent designs, vendor or roadmap decisions. Use for \"adversarial review\", \"red team\", \"second opinion\", \"poke holes in\", \"is this safe to ship\", \"talk me out of this\". Not for quick answers or throwaway code."
 metadata:
   version: "1.1.0"
   tags: [review, quality, safety, multi-agent]

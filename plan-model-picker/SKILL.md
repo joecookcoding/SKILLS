@@ -1,6 +1,6 @@
 ---
 name: plan-model-picker
-description: "Pick the Claude model and effort level for each phase of a plan, whether it needs a lead session, and which phases can launch at once. Use for \"which model should run this plan\", \"what model for each phase\", \"model and effort for this plan\", \"how do I launch this plan\", \"which phases can run in parallel\", \"split this plan into phases\", \"make this plan into action lists\", \"do I need an executor or orchestrator session\", or before handing a plan file to fresh sessions. Not for writing or reviewing the plan, or for picking a model in API code (claude-api)."
+description: "Pick the Claude model and effort level for each phase of a plan, whether it needs a lead session, and which phases can run at once. Use for \"which model should run this plan\", \"model and effort per phase\", \"which phases can run in parallel\", \"split this plan into phases\", or before handing a plan to fresh sessions. Not for writing plans or API model choice."
 ---
 
 # Plan Model Picker

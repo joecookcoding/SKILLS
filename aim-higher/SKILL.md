@@ -1,6 +1,6 @@
 ---
 name: aim-higher
-description: "Raise the ambition of a task before handing it to Claude: ask for the outcome instead of the task (altitude), the expert's version built from raw material (depth), methods from other fields (range), and an outside judge that shows it worked. Use for \"be more ambitious\", \"aim higher\", \"think bigger\", \"what should I actually be asking for\", \"the goal behind the goal\", \"a deeper version of this task\", \"what would an expert do here\", \"rewrite my prompt to be more ambitious\", \"I keep asking Claude for small fixes\", \"take me out of the loop\", \"turn this into a durable workflow\", or before writing a plan or a long-running agent loop. Not for executing a task the user already scoped, or for picking models (plan-model-picker)."
+description: "Raise a task's ambition before handing it to Claude: the outcome instead of the task, the expert's version, methods from other fields, and an outside judge that shows it worked. Use for \"aim higher\", \"think bigger\", \"what should I actually be asking for\", \"turn this into a durable workflow\", or before writing a plan or agent loop. Not for already-scoped tasks or model picking."
 ---
 
 # Aim Higher

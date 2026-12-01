@@ -1,6 +1,6 @@
 ---
 name: legal-draft
-description: Draft or update legal text from General Legal's attorney-drafted CC0 templates (bundled), or write a short notice or disclaimer backed by a project's own terms. Use for "/legal-draft", "write a disclaimer", "add a notice", "do we need a disclaimer for X", terms of service or terms of use, privacy policy, cookie notice or banner text, DPA, MSA, NDA (mutual or one-way), HIPAA BAA, advisor agreement, offer letter, "contract template", "legal page", upload or copyright notices, DMCA, trademark or "not affiliated" lines, "illustrative example" labels, sign-up agreement lines, consent checkboxes, email footers, "not legal/medical/financial advice" lines, and AI-generated-content disclosures. Also use before changing any existing legal page, so its clause numbers and facts stay right. Not legal advice; it lists what a lawyer or the owner must decide.
+description: "Draft or update legal text from bundled CC0 attorney templates, or write a short notice backed by a project's own terms: terms of service, privacy policy, cookie text, NDA, DPA, MSA, disclaimers, DMCA, trademark or AI-content notices, consent lines. Use for \"/legal-draft\", \"write a disclaimer\", \"legal page\", and before changing an existing legal page. Not legal advice."
 ---
 
 # legal-draft
